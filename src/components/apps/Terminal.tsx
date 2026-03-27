@@ -109,7 +109,7 @@ this.commands = {
   about: () => this.generateResultRow(
     this.curInputTimes,
     <span>
-  wow t’es arrivé jusqu’ici ? t’es un bon en vrai.<br />
+  wow t’es arrivé jusqu’ici ?<br />
   moi c’est Nathan Grand, 18 ans, bachelier STI2D.<br /><br />
 
   je suis pas tombé dans l’informatique par passion d’enfance — ça a commencé
@@ -204,8 +204,8 @@ socials: () =>
 <span>
 🎯 Goals:
 <br />- Rendre fiers mes parents 
-<br />- Devenir champion du monde de boxe 🥊  
-<br />- Toujours être entouré de personnes positives et drole 
+<br />- Jouer en haut niveau a la boxe 🥊
+<br />- Toujours être entouré de personnes positives et drole
 <br />- Apprendre, progresser et ne jamais arrêter de découvrir de nouvelles choses
 </span>
   ),
